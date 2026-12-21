@@ -6,7 +6,7 @@
   <a href="https://github.com/piyushexe23-spec?tab=repositories">Repositories</a>
 </p>
 
-I'm an **Associate QA Engineer** in New Delhi. I like tracing a feature from the database to the screen and finding where it breaks.
+I'm an **QA Engineer** in New Delhi. I like tracing a feature from the database to the screen and finding where it breaks.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=react,ts,js,vite,py,django,postgres,git,linux,flutter,dart&amp;theme=dark" width="600" alt="React, TypeScript, JavaScript, Vite, Python, Django, PostgreSQL, Git, Linux, Flutter and Dart">

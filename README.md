@@ -6,7 +6,11 @@
   <a href="https://github.com/piyushexe23-spec?tab=repositories">Repositories</a>
 </p>
 
-I'm an **Associate QA Engineer** based in New Delhi. I build web applications and test how their parts work together. One of my favourite checks starts with a product added in an admin dashboard and ends with a shopper finding it on the storefront.
+I'm an **Associate QA Engineer** in New Delhi. I like tracing a feature from the database to the screen and finding where it breaks.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,js,vite,py,django,postgres,git,linux,flutter,dart&amp;theme=dark" width="600" alt="React, TypeScript, JavaScript, Vite, Python, Django, PostgreSQL, Git, Linux, Flutter and Dart">
+</p>
 
 ### Currently building  ·  [Ranjaka](https://ranjaka.com)
 
@@ -16,7 +20,9 @@ I'm working on a custom e-commerce platform with a **React and TypeScript** stor
 - **Backend** — Keep dashboard and storefront API routes separate while running them in one Django project.
 - **QA** — Write regression tests for which routes each host should serve, including requests that should return a 404.
 
-### Tools I use
+<details>
+<summary><strong>Full tech stack and testing skills</strong></summary>
+
 
 | Area | Stack |
 | --- | --- |
@@ -25,6 +31,8 @@ I'm working on a custom e-commerce platform with a **React and TypeScript** stor
 | Quality engineering | Functional testing · API testing · Integration tests · Regression testing |
 | Development & deployment | Git · GitHub · Linux · VS Code · Vercel |
 | Mobile & hardware | Flutter · Dart · Bluetooth Low Energy · ESP32 · ESP8266 |
+
+</details>
 
 ### Beyond the storefront
 

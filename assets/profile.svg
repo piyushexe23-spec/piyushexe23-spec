@@ -1,25 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="286" viewBox="0 0 1080 286" role="img" aria-labelledby="title">
-<title id="title">Piyush Kumar · Associate QA Engineer · Full-stack development</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="350" viewBox="0 0 1080 350">
+<title>Piyush Kumar | Associate QA Engineer</title>
 <defs>
-<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#090f22"/><stop offset="1" stop-color="#211a4d"/></linearGradient>
-<linearGradient id="line"><stop stop-color="#51ebef"/><stop offset="1" stop-color="#b697ff"/></linearGradient>
-<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.1" fill="#bbb7ff" opacity=".21"/></pattern>
-<path id="track" d="M682 192H740Q762 192 762 170V116Q762 94 784 94H903Q925 94 925 116V170Q925 192 947 192H1020"/>
-<style>@media(prefers-reduced-motion:no-preference){.pulse{animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-530}}}</style>
-</defs>
-<rect width="1080" height="286" rx="22" fill="url(#bg)"/>
-<rect x="635" width="431" height="286" fill="url(#dots)"/>
-<g font-family="DejaVu Sans,Arial,sans-serif">
-<text x="56" y="68" fill="#65e8eb" font-family="monospace" font-size="17" letter-spacing="3">QA ENGINEERING  /  FULL STACK</text>
-<text x="52" y="156" font-size="76" font-weight="bold" letter-spacing="-3" fill="#fafaff">Piyush Kumar</text>
-<text x="56" y="216" font-size="23" fill="#d1d5ff">React interfaces · Django APIs · Software testing</text>
-</g>
-<g fill="none" stroke-width="4" stroke-linecap="round">
-<path d="M682 192H1020" stroke="#6763aa"/>
-<use href="#track" stroke="url(#line)"/>
-<use href="#track" class="pulse" stroke="white" stroke-dasharray="20 510"/>
-<g fill="#141733" stroke="#51ebef"><circle cx="706" cy="192" r="10"/><circle cx="843" cy="94" r="25"/><path d="m832 94 8 8 15-17"/></g>
-<circle cx="980" cy="192" r="10" stroke="#bc9aff" fill="#211a4d"/>
-</g>
-<g font-family="monospace" font-size="16" fill="#dddafa" text-anchor="middle" letter-spacing="2"><text x="706" y="233">BUILD</text><text x="843" y="150">TEST</text><text x="980" y="233">SHIP</text></g>
+<linearGradient id="night" x2="0.95" y2="0.25"><stop stop-color="#090e21"/><stop offset=".53" stop-color="#191638"/><stop offset="1" stop-color="#40336e"/></linearGradient>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#292776"/><stop offset=".65" stop-color="#9254c5"/><stop offset="1" stop-color="#fe968a"/></linearGradient>
+<clipPath id="window"><rect x="650" y="28" width="388" height="245" rx="12"/></clipPath>
+<clipPath id="type"><rect class="reveal" x="90" y="193" width="395" height="42"/></clipPath>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.reveal{animation:typing 7s steps(25) infinite}
+@keyframes typing{0%,95%,100%{width:0px}42%,82%{width:395px}}
+.cursor{animation:move 7s steps(25) infinite}
+@keyframes move{0%,95%,100%{transform:translateX(-395px)}42%,82%{transform:translateX(0)}}
+.star{animation:twinkle 2s alternate infinite}
+@keyframes twinkle{from{opacity:.18}to{opacity:1}}
+.eyes{transform-origin:915px 201px;animation:blink 4s infinite}
+@keyframes blink{0%,46%,50%,100%{transform:scaleY(1)}48%{transform:scaleY(.05)}}
+.cat{animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(4px)}}
+.paw{animation:tap .55s ease-in-out alternate infinite}
+@keyframes tap{to{transform:translateY(-8px)}}
+.comet{animation:shoot 6s linear infinite}
+@keyframes shoot{0%{opacity:0;transform:translate(0,0)}4%{opacity:1}19%,100%{opacity:0;transform:translate(-230px,100px)}}
+.steam{animation:rise 2.6s ease-out infinite}
+@keyframes rise{0%{transform:translateY(6px);opacity:0}40%{opacity:.8}100%{transform:translateY(-16px);opacity:0}}
+}
+</style></defs>
+<rect width="1080" height="350" rx="22" fill="url(#night)"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="54" y="80" font-size="20" font-weight="bold" fill="#86eee4" letter-spacing="4">HELLO, I'M</text>
+<text x="48" y="166" font-size="76" font-weight="bold" letter-spacing="-3" fill="#fff8ff">Piyush Kumar</text>
+<g font-family="monospace" font-size="26" fill="#80f7e4"><text x="54" y="224">&gt;</text><text x="90" y="224" clip-path="url(#type)">I build and test web apps</text><path class="cursor" d="M485 201v27" stroke="#80f7e4" stroke-width="3"/></g>
+<text x="54" y="284" fill="#c9c4f1" font-size="22">Associate QA Engineer  ·  React  /  Django</text></g>
+<rect x="644" y="22" width="400" height="257" rx="16" fill="#110f2b"/>
+<g clip-path="url(#window)"><rect x="650" y="28" width="388" height="245" fill="url(#sky)"/>
+<circle cx="658" cy="32" r="0.8" fill="white" class="star" style="animation-delay:-0s"/><circle cx="771" cy="93" r="1.4" fill="white" class="star" style="animation-delay:-0.4s"/><circle cx="884" cy="49" r="2" fill="white" class="star" style="animation-delay:-0.8s"/><circle cx="997" cy="110" r="0.8" fill="white" class="star" style="animation-delay:-1.2000000000000002s"/><circle cx="734" cy="66" r="1.4" fill="white" class="star" style="animation-delay:-1.6s"/><circle cx="847" cy="127" r="2" fill="white" class="star" style="animation-delay:-2s"/><circle cx="960" cy="83" r="0.8" fill="white" class="star" style="animation-delay:-2.4000000000000004s"/><circle cx="697" cy="39" r="1.4" fill="white" class="star" style="animation-delay:-0s"/><circle cx="810" cy="100" r="2" fill="white" class="star" style="animation-delay:-0.4s"/><circle cx="923" cy="56" r="0.8" fill="white" class="star" style="animation-delay:-0.8s"/><circle cx="660" cy="117" r="1.4" fill="white" class="star" style="animation-delay:-1.2000000000000002s"/><circle cx="773" cy="73" r="2" fill="white" class="star" style="animation-delay:-1.6s"/><circle cx="886" cy="134" r="0.8" fill="white" class="star" style="animation-delay:-2s"/><circle cx="999" cy="90" r="1.4" fill="white" class="star" style="animation-delay:-2.4000000000000004s"/><circle cx="736" cy="46" r="2" fill="white" class="star" style="animation-delay:-0s"/><circle cx="849" cy="107" r="0.8" fill="white" class="star" style="animation-delay:-0.4s"/><circle cx="962" cy="63" r="1.4" fill="white" class="star" style="animation-delay:-0.8s"/><circle cx="699" cy="124" r="2" fill="white" class="star" style="animation-delay:-1.2000000000000002s"/><circle cx="812" cy="80" r="0.8" fill="white" class="star" style="animation-delay:-1.6s"/><circle cx="925" cy="36" r="1.4" fill="white" class="star" style="animation-delay:-2s"/><circle cx="662" cy="97" r="2" fill="white" class="star" style="animation-delay:-2.4000000000000004s"/><circle cx="775" cy="53" r="0.8" fill="white" class="star" style="animation-delay:-0s"/><circle cx="888" cy="114" r="1.4" fill="white" class="star" style="animation-delay:-0.4s"/><circle cx="1001" cy="70" r="2" fill="white" class="star" style="animation-delay:-0.8s"/><circle cx="738" cy="131" r="0.8" fill="white" class="star" style="animation-delay:-1.2000000000000002s"/><circle cx="851" cy="87" r="1.4" fill="white" class="star" style="animation-delay:-1.6s"/><circle cx="964" cy="43" r="2" fill="white" class="star" style="animation-delay:-2s"/><circle cx="701" cy="104" r="0.8" fill="white" class="star" style="animation-delay:-2.4000000000000004s"/><circle cx="814" cy="60" r="1.4" fill="white" class="star" style="animation-delay:-0s"/><circle cx="927" cy="121" r="2" fill="white" class="star" style="animation-delay:-0.4s"/><circle cx="664" cy="77" r="0.8" fill="white" class="star" style="animation-delay:-0.8s"/><circle cx="777" cy="33" r="1.4" fill="white" class="star" style="animation-delay:-1.2000000000000002s"/><circle cx="890" cy="94" r="2" fill="white" class="star" style="animation-delay:-1.6s"/><circle cx="1003" cy="50" r="0.8" fill="white" class="star" style="animation-delay:-2s"/><circle cx="740" cy="111" r="1.4" fill="white" class="star" style="animation-delay:-2.4000000000000004s"/><circle cx="853" cy="67" r="2" fill="white" class="star" style="animation-delay:-0s"/><circle cx="966" cy="128" r="0.8" fill="white" class="star" style="animation-delay:-0.4s"/><circle cx="703" cy="84" r="1.4" fill="white" class="star" style="animation-delay:-0.8s"/><circle cx="816" cy="40" r="2" fill="white" class="star" style="animation-delay:-1.2000000000000002s"/><circle cx="929" cy="101" r="0.8" fill="white" class="star" style="animation-delay:-1.6s"/><circle cx="666" cy="57" r="1.4" fill="white" class="star" style="animation-delay:-2s"/><circle cx="779" cy="118" r="2" fill="white" class="star" style="animation-delay:-2.4000000000000004s"/><circle cx="892" cy="74" r="0.8" fill="white" class="star" style="animation-delay:-0s"/><circle cx="1005" cy="135" r="1.4" fill="white" class="star" style="animation-delay:-0.4s"/><circle cx="742" cy="91" r="2" fill="white" class="star" style="animation-delay:-0.8s"/>
+<path class="comet" d="M940 45l60-26-57 28" fill="#fff"/>
+<circle cx="963" cy="85" r="46" fill="#ffdbba" opacity=".12"/><circle cx="963" cy="85" r="32" fill="#ffebc9"/>
+<g transform="translate(648 131)"><rect width="31" height="150" fill="#4e3779"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g><g transform="translate(677 174)"><rect width="31" height="150" fill="#372661"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g><g transform="translate(706 144)"><rect width="31" height="150" fill="#4e3779"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g><g transform="translate(735 187)"><rect width="31" height="150" fill="#372661"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g><g transform="translate(764 157)"><rect width="31" height="150" fill="#4e3779"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g><g transform="translate(793 200)"><rect width="31" height="150" fill="#372661"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g><g transform="translate(822 170)"><rect width="31" height="150" fill="#4e3779"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g><g transform="translate(851 140)"><rect width="31" height="150" fill="#372661"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g><g transform="translate(880 183)"><rect width="31" height="150" fill="#4e3779"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g><g transform="translate(909 153)"><rect width="31" height="150" fill="#372661"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g><g transform="translate(938 196)"><rect width="31" height="150" fill="#4e3779"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g><g transform="translate(967 166)"><rect width="31" height="150" fill="#372661"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g><g transform="translate(996 136)"><rect width="31" height="150" fill="#4e3779"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g><g transform="translate(1025 179)"><rect width="31" height="150" fill="#372661"/><path d="M8 12h5m6 0h4M8 24h5m6 12h4" stroke="#ffc399" stroke-width="5"/></g>
+<path d="M842 27v245M650 121h400" stroke="#1e1844" stroke-width="10"/></g>
+<path d="M592 287h468l-32 33H560Z" fill="#7758a7"/><path d="M560 320h468v9H560Z" fill="#372653"/>
+<g class="cat"><path d="M850 285Q842 240 867 224Q844 206 861 145L894 168Q918 162 941 170L976 147Q995 215 964 230Q989 257 980 285" fill="#ffba77" stroke="#2c193d" stroke-width="6" stroke-linejoin="round"/>
+<path d="M866 158l18 15-20 9m106-22-19 15 22 8" fill="#e77773"/>
+<path d="M901 169l5 14 4-15m7 0 4 16 5-16" fill="#d57b51"/>
+<g class="eyes" fill="#281d3a"><ellipse cx="884" cy="201" rx="5" ry="8"/><ellipse cx="943" cy="201" rx="5" ry="8"/></g>
+<path d="M903 213q5 7 11 0 6 7 11 0" stroke="#482440" fill="none" stroke-width="3"/><path d="M908 207h12l-6 6" fill="#703349"/>
+<path d="M863 214h12m76 0h12" stroke="#ef8276" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M788 284h165v11H788Z" fill="#18152f"/><g fill="#ffe2b5" stroke="#382142" stroke-width="4"><rect class="paw" x="864" y="262" width="35" height="24" rx="12"/><rect class="paw" style="animation-delay:-.55s" x="910" y="262" width="35" height="24" rx="12"/></g>
+<path d="M689 185h148l30 109H718Z" fill="#332953" stroke="#a392ef" stroke-width="5" stroke-linejoin="round"/><text x="751" y="251" font-family="monospace" font-size="30" font-weight="bold" fill="#80f7e4">&lt;/&gt;</text>
+<path d="M620 259q-29-7-24 12t26 8" stroke="#71d3d0" stroke-width="7" fill="none"/><rect x="614" y="250" width="47" height="46" rx="10" fill="#85e7db"/><path class="steam" d="M629 240q-8-8 0-16t0-15m16 31q-8-9 0-17" stroke="#fce4ff" stroke-width="4" fill="none" stroke-linecap="round"/>
 </svg>

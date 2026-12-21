@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="286" viewBox="0 0 1080 286" role="img" aria-labelledby="title">
+<title id="title">Piyush Kumar · Associate QA Engineer · Full-stack development</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#090f22"/><stop offset="1" stop-color="#211a4d"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#51ebef"/><stop offset="1" stop-color="#b697ff"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.1" fill="#bbb7ff" opacity=".21"/></pattern>
+<path id="track" d="M682 192H740Q762 192 762 170V116Q762 94 784 94H903Q925 94 925 116V170Q925 192 947 192H1020"/>
+<style>@media(prefers-reduced-motion:no-preference){.pulse{animation:flow 6s linear infinite}@keyframes flow{to{stroke-dashoffset:-530}}}</style>
+</defs>
+<rect width="1080" height="286" rx="22" fill="url(#bg)"/>
+<rect x="635" width="431" height="286" fill="url(#dots)"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="56" y="68" fill="#65e8eb" font-family="monospace" font-size="17" letter-spacing="3">QA ENGINEERING  /  FULL STACK</text>
+<text x="52" y="156" font-size="76" font-weight="bold" letter-spacing="-3" fill="#fafaff">Piyush Kumar</text>
+<text x="56" y="216" font-size="23" fill="#d1d5ff">React interfaces · Django APIs · Software testing</text>
+</g>
+<g fill="none" stroke-width="4" stroke-linecap="round">
+<path d="M682 192H1020" stroke="#6763aa"/>
+<use href="#track" stroke="url(#line)"/>
+<use href="#track" class="pulse" stroke="white" stroke-dasharray="20 510"/>
+<g fill="#141733" stroke="#51ebef"><circle cx="706" cy="192" r="10"/><circle cx="843" cy="94" r="25"/><path d="m832 94 8 8 15-17"/></g>
+<circle cx="980" cy="192" r="10" stroke="#bc9aff" fill="#211a4d"/>
+</g>
+<g font-family="monospace" font-size="16" fill="#dddafa" text-anchor="middle" letter-spacing="2"><text x="706" y="233">BUILD</text><text x="843" y="150">TEST</text><text x="980" y="233">SHIP</text></g>
+</svg>
